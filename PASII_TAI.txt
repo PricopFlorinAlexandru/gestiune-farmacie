@@ -1,0 +1,13 @@
+PAȘII TĂI:
+1. Descarcă și dezarhivează proiectul.
+2. Completează numele/grupa/profesorul în documentația Word și prezentare.
+3. Instalează PostgreSQL și creează baza farmacie_db.
+4. Rulează database/01_schema.sql, apoi database/02_seed.sql.
+5. Configurează DATABASE_URL.
+6. Rulează: pip install -r app/requirements.txt
+7. Rulează: streamlit run app/main.py
+8. Rulează: python ai/predictie_cerere.py
+9. Verifică tabelul predictii_ia și execută interogările din 03_queries.sql individual.
+10. Fă capturi proprii, actualizează documentația și explică fiecare componentă.
+11. Inițializează Git și publică repository-ul pe GitHub.
+12. Fă commit-uri reale pe parcurs; nu încărca totul într-un singur commit final.
