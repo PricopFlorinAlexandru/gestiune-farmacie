@@ -4,7 +4,7 @@ Proiect didactic pentru disciplina Proiectarea Bazelor de Date.
 
 ## Funcționalități
 - administrarea categoriilor, furnizorilor și produselor;
-- evidența loturilor, stocurilor și termenelor de expirare;
+- evidența vânzărilor și a pozițiilor de vânzare în baza de date;
 - înregistrarea vânzărilor și a pozițiilor din vânzare;
 - rapoarte SQL pentru vânzări și stocuri;
 - aplicație CRUD realizată cu Streamlit;
@@ -41,15 +41,11 @@ Linux/macOS:
 `export DATABASE_URL="postgresql://postgres:PAROLA_TA@localhost:5432/farmacie_db"`
 
 ## 3. Git și GitHub
-```bash
-git init
-git add .
-git commit -m "v0.1 analiza domeniului si structura proiectului"
-git branch -M main
-git remote add origin https://github.com/UTILIZATOR/gestiune-farmacie.git
-git push -u origin main
-```
-Înlocuiește `UTILIZATOR` cu numele contului tău GitHub și creează în prealabil un repository gol.
+Codul sursă, scripturile SQL, documentația și prezentarea proiectului sunt disponibile în repository-ul GitHub:
+
+https://github.com/PricopFlorinAlexandru/gestiune-farmacie
+
+Proiectul a fost gestionat cu Git, iar modificările au fost publicate în repository prin operațiile commit și push.
 
 ## 4. Etape recomandate și tag-uri
 - `v0.1-analiza` – scop, cerințe, README;
@@ -68,4 +64,4 @@ Entități: categorii, furnizori, produse, loturi, angajați, vânzări, poziți
 Relațiile sunt explicate în `docs/diagrama_ER.md`.
 
 ## 6. Personalizare obligatorie înainte de predare
-Completează numele, grupa, cadrul didactic și anul universitar în documentație. Rulează scripturile, verifică rezultatele, adaugă capturi proprii din pgAdmin și aplicație și adaptează concluziile la ce ai implementat efectiv. Proiectul este un punct de pornire pe care trebuie să îl înțelegi și să îl poți explica.
+Completează numele, grupa, cadrul didactic și anul universitar în documentație. Rulează scripturile, verifică rezultatele, adaugă capturi proprii din pgAdmin și aplicație și adaptează concluziile la ce ai implementat efectiv. Proiectul reprezintă o aplicație demonstrativă implementată și testată, cu limitările și posibilitățile de dezvoltare ulterioară prezentate în documentație.
